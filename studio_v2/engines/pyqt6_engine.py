@@ -25,7 +25,9 @@ from ..depth import ParallaxCard, crop_resize_rgb, get_or_compute_depth
 from ..schema import CardSpec, MapSpec, ProjectSpec
 from .base import BaseEngine
 
-PYQT_LIB = pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\lib")
+from ..config import PATHS
+
+PYQT_LIB = PATHS.pyqt_lib_dir
 
 
 def _clamp01(x: float) -> float:
@@ -80,7 +82,7 @@ class PyQt6Engine(BaseEngine):
         audio_wav: Optional[pathlib.Path] = None,
         probe_only: bool = False,
     ) -> pathlib.Path:
-        if str(PYQT_LIB) not in sys.path and PYQT_LIB.exists():
+        if PYQT_LIB is not None and str(PYQT_LIB) not in sys.path and PYQT_LIB.exists():
             sys.path.insert(0, str(PYQT_LIB))
 
         from PyQt6.QtCore import QPointF, QRectF, Qt

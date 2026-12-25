@@ -1,0 +1,11 @@
+# Core free dependencies — runs AI Video Studio V2 out of the box (Rs. 0 / $0)
+numpy>=1.26
+scipy>=1.11
+pillow>=10.0
+opencv-python>=4.9
+onnxruntime>=1.18
+edge-tts>=6.1
+pypdf>=4.0
+pyyaml>=6.0
+requests>=2.31
+PyQt6>=6.6

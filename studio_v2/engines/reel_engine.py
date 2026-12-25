@@ -26,7 +26,9 @@ from ..depth import depth_for_array
 from ..schema import PaletteSpec, ProjectSpec
 from .base import BaseEngine
 
-PYQT_LIB = pathlib.Path(__file__).resolve().parents[2] / "DostiStudio" / "lib"
+from ..config import PATHS
+
+PYQT_LIB = PATHS.pyqt_lib_dir or (pathlib.Path(__file__).resolve().parents[2] / "DostiStudio" / "lib")
 OS_STILL = 1.16   # overscan for camera moves on stills
 OS_VIDEO = 1.07   # overscan for gentle moves on video
 

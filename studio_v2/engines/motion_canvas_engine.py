@@ -8,7 +8,9 @@ from typing import Any, Dict, Optional
 from ..schema import ProjectSpec
 from .base import BaseEngine
 
-MC_DIR = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\motion_canvas_app")
+from ..config import PATHS
+
+MC_DIR = PATHS.motion_canvas_app
 
 
 class MotionCanvasEngine(BaseEngine):

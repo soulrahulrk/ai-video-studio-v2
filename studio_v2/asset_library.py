@@ -14,7 +14,9 @@ import cv2
 import numpy as np
 from PIL import Image
 
-DB_PATH = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\assets_library.db")
+from .config import PATHS
+
+DB_PATH = PATHS.asset_db
 
 IMG_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 AUD_EXTS = {".wav", ".mp3", ".m4a", ".ogg"}

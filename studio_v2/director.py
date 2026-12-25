@@ -13,7 +13,9 @@ from .qc import probe_video
 from .schema import ProjectSpec
 from .timeline import apply_mode, build_timeline_from_spec
 
-STATE_FILE = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\state\progress.json")
+from .config import PATHS
+
+STATE_FILE = PATHS.state_file
 
 
 def save_state(project: str, stage: str, extra: Optional[Dict[str, Any]] = None) -> None:

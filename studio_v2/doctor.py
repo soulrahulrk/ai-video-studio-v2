@@ -10,10 +10,13 @@ import subprocess
 import sys
 from typing import Any, Dict
 
-PYQT_LIB = pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\lib")
-DEPTH_MODEL = pathlib.Path(r"c:\Users\rahul\Videos\gta\Vada\depth.onnx")
-CHROME_EXE = pathlib.Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
-REMOTION_APP = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\remotion_app")
+from .config import PATHS, get_credentials_status
+from .providers import list_providers
+
+PYQT_LIB = PATHS.pyqt_lib_dir
+DEPTH_MODEL = PATHS.depth_model
+CHROME_EXE = PATHS.chrome_exe
+REMOTION_APP = PATHS.remotion_app
 
 
 def _run_cmd(cmd: list[str]) -> str:
@@ -25,7 +28,7 @@ def _run_cmd(cmd: list[str]) -> str:
 
 
 def run_doctor() -> Dict[str, Any]:
-    if str(PYQT_LIB) not in sys.path and PYQT_LIB.exists():
+    if PYQT_LIB is not None and str(PYQT_LIB) not in sys.path and PYQT_LIB.exists():
         sys.path.insert(0, str(PYQT_LIB))
 
     pkgs = [
@@ -54,7 +57,7 @@ def run_doctor() -> Dict[str, Any]:
     ff_enc = _run_cmd(["ffmpeg", "-hide_banner", "-encoders"])
     nvenc = [e for e in ("h264_nvenc", "hevc_nvenc", "av1_nvenc") if e in ff_enc]
 
-    disk = shutil.disk_usage(r"C:\Users\rahul\Videos\gta")
+    disk = shutil.disk_usage(PATHS.repo_root)
     npm_bin = shutil.which("npm") or "npm.cmd"
     report = {
         "python": sys.version.split()[0],
@@ -62,10 +65,12 @@ def run_doctor() -> Dict[str, Any]:
         "node": _run_cmd(["node", "--version"]),
         "npm": _run_cmd([npm_bin, "--version"]),
         "gpu": gpu_info,
-        "disk_c_free_gb": round(disk.free / (1024 ** 3), 1),
+        "disk_free_gb": round(disk.free / (1024 ** 3), 1),
         "ffmpeg_nvenc": nvenc,
-        "chrome_available": CHROME_EXE.exists(),
+        "chrome_available": bool(CHROME_EXE and CHROME_EXE.exists()),
         "depth_onnx_mb": round(DEPTH_MODEL.stat().st_size / (1024 ** 2), 1) if DEPTH_MODEL.exists() else None,
+        "credentials_configured": get_credentials_status(),
+        "providers": list_providers(),
         "packages": pkg_status,
         "engines": {
             "pyqt6": {

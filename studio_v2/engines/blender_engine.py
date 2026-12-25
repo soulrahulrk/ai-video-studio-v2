@@ -9,8 +9,10 @@ from typing import Any, Dict, Optional
 from ..schema import ProjectSpec
 from .base import BaseEngine
 
-BLENDER_EXE = pathlib.Path(r"C:\Users\rahul\Videos\gta\neon-pulse-3d\blender\blender-4.5.9-windows-x64\blender.exe")
-TEMPLATE_PY = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\blender_templates\title_stage.py")
+from ..config import PATHS
+
+BLENDER_EXE = PATHS.blender_exe
+TEMPLATE_PY = PATHS.blender_templates / "title_stage.py"
 
 
 class BlenderEngine(BaseEngine):
@@ -19,16 +21,16 @@ class BlenderEngine(BaseEngine):
     def capabilities(self) -> Dict[str, Any]:
         return {
             "engine": "blender",
-            "installed": BLENDER_EXE.exists(),
-            "exe": str(BLENDER_EXE),
+            "installed": bool(BLENDER_EXE and BLENDER_EXE.exists()),
+            "exe": str(BLENDER_EXE) if BLENDER_EXE else None,
             "render_backend": "BLENDER_EEVEE_NEXT",
             "license": "GPL-2.0+ (free for commercial use; rendered videos unrestricted)",
             "best_for": ["3D product renders", "Volumetric cinematic lighting", "Architectural flythroughs", "Logo stings"],
         }
 
     def render(self, spec: ProjectSpec, audio_wav: Optional[pathlib.Path] = None, probe_only: bool = False) -> pathlib.Path:
-        if not BLENDER_EXE.exists():
-            raise RuntimeError(f"Blender executable not found at {BLENDER_EXE}")
+        if not BLENDER_EXE or not BLENDER_EXE.exists():
+            raise RuntimeError("Blender executable not found. Install Blender or set BLENDER_EXE in .env.")
         out_mp4 = pathlib.Path(spec.output_mp4)
         out_mp4.parent.mkdir(parents=True, exist_ok=True)
         script = pathlib.Path(spec.extra.get("blender_script", str(TEMPLATE_PY)))

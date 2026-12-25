@@ -12,10 +12,12 @@ from typing import Any, Dict, Optional
 from ..schema import ProjectSpec
 from .base import BaseEngine
 
-WORKSPACE_ROOT = pathlib.Path(r"c:\Users\rahul\Videos\gta")
+from ..config import PATHS
+
+WORKSPACE_ROOT = PATHS.repo_root
 THREE_PKG = WORKSPACE_ROOT / "node_modules" / "three"
-CHROME_EXE = pathlib.Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
-TEMPLATE_HTML = WORKSPACE_ROOT / "studio_v2" / "threejs_templates" / "scene_3d.html"
+CHROME_EXE = PATHS.chrome_exe
+TEMPLATE_HTML = PATHS.threejs_templates / "scene_3d.html"
 
 
 class _QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -29,9 +31,9 @@ class ThreeJSEngine(BaseEngine):
     def capabilities(self) -> Dict[str, Any]:
         return {
             "engine": "threejs",
-            "installed": THREE_PKG.exists() and CHROME_EXE.exists(),
+            "installed": bool(THREE_PKG.exists() and CHROME_EXE and CHROME_EXE.exists()),
             "three_path": str(THREE_PKG),
-            "chrome_path": str(CHROME_EXE),
+            "chrome_path": str(CHROME_EXE) if CHROME_EXE else None,
             "license": "MIT License (free for commercial use)",
             "template": str(TEMPLATE_HTML),
             "best_for": ["Real-time WebGL 3D reels", "Shader FX & wireframes", "Particle clouds", "Interactive product shots"],
@@ -54,7 +56,7 @@ class ThreeJSEngine(BaseEngine):
                 url = f"http://127.0.0.1:{port}/{rel}"
                 with sync_playwright() as p:
                     browser = p.chromium.launch(
-                        executable_path=str(CHROME_EXE) if CHROME_EXE.exists() else None,
+                        executable_path=str(CHROME_EXE) if (CHROME_EXE and CHROME_EXE.exists()) else None,
                         args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"],
                     )
                     page = browser.new_page(viewport={"width": spec.render.width, "height": spec.render.height})

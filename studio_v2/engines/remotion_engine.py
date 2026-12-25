@@ -10,8 +10,10 @@ from typing import Any, Dict, Optional
 from ..schema import ProjectSpec
 from .base import BaseEngine
 
-REMOTION_APP = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\remotion_app")
-CHROME_EXE = pathlib.Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe")
+from ..config import PATHS
+
+REMOTION_APP = PATHS.remotion_app
+CHROME_EXE = PATHS.chrome_exe
 
 
 class RemotionEngine(BaseEngine):
@@ -22,7 +24,7 @@ class RemotionEngine(BaseEngine):
             "engine": "remotion",
             "app_dir": str(REMOTION_APP),
             "installed": (REMOTION_APP / "node_modules").exists(),
-            "chrome_available": CHROME_EXE.exists(),
+            "chrome_available": bool(CHROME_EXE and CHROME_EXE.exists()),
             "license": "Free for individuals & companies <=3 employees; Company License required for 4+ employees",
             "install_cmd": f"cd \"{REMOTION_APP}\" && npm install",
             "best_for": [
@@ -68,7 +70,7 @@ class RemotionEngine(BaseEngine):
             npx_bin, "remotion", "render", "src/index.ts", comp, str(out_mp4),
             f"--props={props_file}",
         ]
-        if CHROME_EXE.exists():
+        if CHROME_EXE and CHROME_EXE.exists():
             cmd.append(f"--browser-executable={CHROME_EXE}")
         if probe_only:
             cmd += ["--frames=0-0"]

@@ -6,13 +6,16 @@ import gc
 import pathlib
 from typing import Any, Dict, List
 
+from .config import PATHS
+
+MODELS_DIR = PATHS.repo_root / "models"
 LOCAL_MODELS = {
-    "depth_onnx": pathlib.Path(r"c:\Users\rahul\Videos\gta\Vada\depth.onnx"),
-    "rife_v426": pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\motion4\rife426.pth"),
-    "sr_esrgan_lite": pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\neural\sr.pth"),
-    "ltx_video": pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\motion4\ltx.safetensors"),
-    "t5_gguf": pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\motion4\t5.gguf"),
-    "face_task": pathlib.Path(r"c:\Users\rahul\Videos\gta\DostiStudio\face.task"),
+    "depth_onnx": PATHS.depth_model,
+    "rife_v426": MODELS_DIR / "rife426.pth",
+    "sr_esrgan_lite": MODELS_DIR / "sr.pth",
+    "ltx_video": MODELS_DIR / "ltx.safetensors",
+    "t5_gguf": MODELS_DIR / "t5.gguf",
+    "face_task": MODELS_DIR / "face.task",
 }
 
 TOOLKIT_CATALOG: List[Dict[str, Any]] = [
@@ -72,12 +75,12 @@ TOOLKIT_CATALOG: List[Dict[str, Any]] = [
     },
     {
         "tool": "Faster Whisper (INT8)",
-        "local_path": r"C:\Users\rahul\.venvs\video_edit\Scripts\python.exe",
-        "installed": pathlib.Path(r"C:\Users\rahul\.venvs\video_edit\Scripts\python.exe").exists(),
+        "local_path": str(PATHS.video_edit_python) if PATHS.video_edit_python else None,
+        "installed": bool(PATHS.video_edit_python and PATHS.video_edit_python.exists()),
         "vram_gb": 2.9,
         "ram_mode": "INT8 CTranslate2 (~2.9–3 GB VRAM for large-v3, <1 GB small)",
         "license": "MIT",
-        "status": "ACTIVE — verified installed in C:\\Users\\rahul\\.venvs\\video_edit (with torch + whisper + cv2 + onnxruntime)",
+        "status": "OPTIONAL — install with `pip install faster-whisper` (or set VIDEO_EDIT_PYTHON in .env)",
     },
     {
         "tool": "ComfyUI + SDXL Lightning / Quantized Image Gen",

@@ -1,0 +1,22 @@
+# Optional AI / Cloud / Additional Rendering Engine dependencies (install only what you want)
+# Local expressive offline Hindi TTS (Apache-2.0):
+#   pip install kokoro soundfile
+#
+# Remote free Google Colab T4 GPU CLI:
+#   uv tool install google-colab-cli
+#
+# Mathematical animations (MIT, Python 3.14 supported in >=0.19.2):
+#   pip install "manim>=0.19.2"
+#
+# Whisper / Faster-Whisper auto-subtitles (MIT):
+#   pip install faster-whisper
+#
+# Three.js Playwright WebGL capture (MIT):
+#   pip install playwright
+#   npm install
+#
+# Remotion (free for individuals & companies <=3 employees):
+#   cd studio_v2/remotion_app && npm install
+#
+# Local/Colab diffusion image & video generation:
+#   pip install torch diffusers transformers accelerate sentencepiece peft imageio imageio-ffmpeg

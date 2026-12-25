@@ -10,7 +10,9 @@ from typing import Any, Dict, Optional
 from ..schema import ProjectSpec
 from .base import BaseEngine
 
-TEMPLATES_DIR = pathlib.Path(r"c:\Users\rahul\Videos\gta\studio_v2\manim_templates")
+from ..config import PATHS
+
+TEMPLATES_DIR = PATHS.manim_templates
 
 
 class ManimEngine(BaseEngine):

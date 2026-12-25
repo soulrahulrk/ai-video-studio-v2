@@ -8,9 +8,12 @@ Modular, zero-paid-API (`₹0`) code-driven AI video production studio built for
 
 ## Key Components
 
-### 1. Core Framework (`studio_v2/`)
+### 1. Core Framework (`studio_v2/` + root setup)
 | Module | Purpose |
 |---|---|
+| `config.py` / `.env.example` | Portable OS-agnostic paths & optional BYO-AI credential loader |
+| `providers.py` | Pluggable voice, image & video providers (free defaults + OpenAI, Gemini, ElevenLabs, fal.ai, Replicate, Pexels, Pixabay, HF, Colab) |
+| `quickstart.py` / `setup.ps1` / `setup.sh` | 1-command setup & zero-credential demo video generator |
 | `schema.py` | Unified JSON `ProjectSpec` schema (cards, camera, maps, routes, stats, audio, HUD, render settings) |
 | `animations.py` | **56 reusable animation components** across 11 categories (cameras, transitions, kinetic typography, particles, lighting, 2.5D parallax, motion blur, charts, maps, diagrams, color grading) |
 | `depth.py` | Cached monocular depth inference (`depth.onnx`, CPU `0 VRAM`) + real-time `cv2.remap` 2.5D parallax |
@@ -42,9 +45,39 @@ Designed for **free-tier Tesla T4 (14.56 GB VRAM / 12.7 GB system RAM)** via `go
 
 ---
 
-## Quickstart
+## Quickstart (Any User — Windows / macOS / Linux)
 
-### Local Studio V2
+### 1. Clone & Install (1 command)
+```powershell
+git clone https://github.com/soulrahulrk/ai-video-studio-v2.git
+cd ai-video-studio-v2
+
+# Windows:
+.\setup.ps1
+
+# macOS / Linux:
+bash setup.sh
+```
+
+### 2. Run Completely Free (Zero API Keys!)
+```powershell
+.venv\Scripts\python.exe quickstart.py
+# Or customize:
+.venv\Scripts\python.exe quickstart.py --title "My Topic" --lines "Hook line." "Key fact." "Call to action." --mode balanced --out my_video.mp4
+```
+
+### 3. Optional: Bring Your Own AI Credentials (`.env`)
+Copy `.env.example` → `.env` and fill **only** the keys you want (leave everything blank for free local mode):
+- `OPENAI_API_KEY` — OpenAI TTS / images / scripts
+- `GEMINI_API_KEY` — Google Gemini scripts / images
+- `ELEVENLABS_API_KEY` — ElevenLabs voiceovers
+- `FAL_KEY` / `REPLICATE_API_TOKEN` — Cloud image & video generation
+- `PEXELS_API_KEY` / `PIXABAY_API_KEY` — Free-tier stock photo search
+- `HF_TOKEN` — Gated Hugging Face models (`indic-parler-tts`, `FLUX`, etc.)
+
+Run `python -m studio_v2.cli doctor` to see every ready local engine, BYO-AI provider, and boolean credential check (secrets are never printed).
+
+### Local Studio V2 CLI
 ```powershell
 python -m studio_v2.cli doctor
 python -m studio_v2.cli ingest --name "Topic" --work-dir "./work" --output-mp4 "./out.mp4" --spec-out "./spec.json" --source "notes.pdf"

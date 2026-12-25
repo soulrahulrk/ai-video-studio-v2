@@ -8,7 +8,9 @@ from typing import Optional, Tuple
 import cv2
 import numpy as np
 
-DEFAULT_MODEL = pathlib.Path(r"c:\Users\rahul\Videos\gta\Vada\depth.onnx")
+from .config import PATHS
+
+DEFAULT_MODEL = PATHS.depth_model
 
 _SESSION = None
 
