@@ -48,6 +48,7 @@ package-lock.json
 # Secrets & local state
 .env
 .env.*
+!.env.example
 *token*
 *secret*
 studio_v2/state/
