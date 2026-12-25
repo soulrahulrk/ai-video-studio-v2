@@ -1,0 +1,81 @@
+{
+  "name": "Haryana Kisan Diwas 2026 — V5 Reel",
+  "work_dir": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v5",
+  "output_mp4": "c:/Users/rahul/Videos/gta/Haryana_Kisan_Diwas_2026_V5_Reel.mp4",
+  "render": {"engine": "reel", "width": 1080, "height": 1920, "fps": 30},
+  "audio": {
+    "tts": "kokoro",
+    "kokoro_voice": "hm_omega",
+    "kokoro_speed": 0.96,
+    "voice": "hi-IN-MadhurNeural",
+    "mood": "indian_doc",
+    "target_lufs": -14.0
+  },
+  "hud": {"top_badge": "23 दिसम्बर 2026  •  किसान दिवस", "font_primary": "Nirmala UI", "font_numbers": "Impact"},
+  "reel": {"grade": "warm_doc", "caption_y": 0.70, "badge_s": 0},
+  "shots": [
+    {
+      "id": "hook",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/clips/roti_hook_live.mp4",
+      "vo": "थाली की हर रोटी के पीछे...",
+      "min_duration": 2.8,
+      "sfx": "impact",
+      "transition": "dip"
+    },
+    {
+      "id": "dawn",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/assets/courtyard_dawn_gen.jpg",
+      "vo": "सूरज से पहले जागता है, हरियाणा का किसान।",
+      "motion": "push_in",
+      "focus": [0.45, 0.3],
+      "titles": [{"text": "हरियाणा का किसान", "style": "lower", "sub": "हर सुबह, सूरज से पहले", "t_in": 0.6}],
+      "transition": "crossfade"
+    },
+    {
+      "id": "land",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/clips/sarson_live.mp4",
+      "vo": "देश की डेढ़ प्रतिशत से भी कम ज़मीन...",
+      "titles": [{"text": "<1.5%", "style": "stat", "sub": "देश की ज़मीन", "t_in": 0.3}],
+      "transition": "crossfade"
+    },
+    {
+      "id": "grain",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/clips/wheat_hands_live.mp4",
+      "vo": "फिर भी पूरे देश का चौदह प्रतिशत अन्न, हरियाणा देता है।",
+      "vo_display": "फिर भी पूरे देश का 14% अन्न, हरियाणा देता है।",
+      "titles": [{"text": "~14%", "style": "stat", "sub": "देश का अन्न", "t_in": 0.3}],
+      "transition": "wipe"
+    },
+    {
+      "id": "sweat",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/assets/woman_farmer_gen.jpg",
+      "vo": "सिरसा से करनाल तक, पसीना बनकर सोना उगता है।",
+      "motion": "pan_up",
+      "focus": [0.5, 0.35],
+      "transition": "crossfade"
+    },
+    {
+      "id": "legacy",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/assets/legacy_grandson_gen.jpg",
+      "vo": "तेईस दिसम्बर, किसान दिवस। हरियाणा के हर किसान को शत् शत् नमन।",
+      "vo_display": "23 दिसम्बर, किसान दिवस। हरियाणा के हर किसान को शत् शत् नमन।",
+      "focus": [0.5, 0.4],
+      "ai": {
+        "prompt": "A dignified elderly Indian farmer with a white beard and white turban sits in a golden ripe wheat field, gently holding his young grandson on his lap. Warm evening wind softly sways the wheat stalks around them. The grandfather breathes calmly and smiles softly with pride, the boy looks ahead. Slow gentle camera push-in, golden hour sunlight, photorealistic documentary film.",
+        "frames": 97,
+        "seed": 2312,
+        "width": 448,
+        "height": 800
+      },
+      "transition": "dip",
+      "transition_s": 0.6
+    },
+    {
+      "id": "finale",
+      "source": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v4/clips/sunset_live.mp4",
+      "min_duration": 3.4,
+      "sfx": "chime",
+      "titles": [{"text": "किसान दिवस", "style": "center", "sub": "हर किसान को शत्-शत् नमन", "t_in": 0.35}]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "T2V test",
+  "work_dir": "c:/Users/rahul/Videos/gta/studio_v2/projects/_t2v_test",
+  "output_mp4": "c:/Users/rahul/Videos/gta/studio_v2/projects/_t2v_test/t2v_test.mp4",
+  "render": {"engine": "reel", "width": 1080, "height": 1920, "fps": 30},
+  "shots": [
+    {"id": "t2v", "source": "", "min_duration": 4.0,
+     "ai": {"mode": "t2v", "prompt": "Golden ripe wheat stalks swaying gently in a warm evening breeze in a vast field in rural Haryana, India, soft golden hour sunlight, shallow depth of field, slow gentle camera dolly forward, photorealistic documentary film.", "frames": 97, "seed": 7}}
+  ]
+}

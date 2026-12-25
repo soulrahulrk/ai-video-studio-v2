@@ -1,0 +1,88 @@
+{
+  "name": "Photosynthesis Explained — Studio V2 Demo",
+  "mode": "balanced",
+  "duration_s": 18.0,
+  "clips": [
+    {
+      "id": "scene_sun",
+      "track": "video",
+      "engine": "pyqt6",
+      "start_s": 0.0,
+      "end_s": 4.4,
+      "asset": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis\\assets\\photo_1_sun.jpg",
+      "animations": [
+        "depth_25d_warp",
+        "cam_handheld_breathe",
+        "light_sun_leak"
+      ],
+      "params": {}
+    },
+    {
+      "id": "scene_eq",
+      "track": "video",
+      "engine": "pyqt6",
+      "start_s": 4.4,
+      "end_s": 5.3,
+      "asset": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis\\assets\\photo_2_eq.jpg",
+      "animations": [
+        "depth_25d_warp",
+        "cam_handheld_breathe",
+        "light_sun_leak"
+      ],
+      "params": {}
+    },
+    {
+      "id": "scene_cycle",
+      "track": "video",
+      "engine": "pyqt6",
+      "start_s": 5.3,
+      "end_s": 10.5,
+      "asset": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis\\assets\\photo_3_cycle.jpg",
+      "animations": [
+        "depth_25d_warp",
+        "cam_handheld_breathe",
+        "light_sun_leak"
+      ],
+      "params": {}
+    },
+    {
+      "id": "vo_vo1",
+      "track": "subtitle",
+      "engine": "pyqt6",
+      "start_s": 0.4,
+      "end_s": 3.4,
+      "asset": "",
+      "animations": [],
+      "params": {
+        "text": "Every green leaf is a tiny solar factory.",
+        "voice": "en-IN-NeerjaNeural"
+      }
+    },
+    {
+      "id": "vo_vo2",
+      "track": "subtitle",
+      "engine": "pyqt6",
+      "start_s": 5.2,
+      "end_s": 8.2,
+      "asset": "",
+      "animations": [],
+      "params": {
+        "text": "6 CO₂ + 6 H₂O → Glucose + 6 O₂",
+        "voice": "en-IN-NeerjaNeural"
+      }
+    },
+    {
+      "id": "vo_vo3",
+      "track": "subtitle",
+      "engine": "pyqt6",
+      "start_s": 11.4,
+      "end_s": 14.4,
+      "asset": "",
+      "animations": [],
+      "params": {
+        "text": "Feeds life & refreshes Earth's air.",
+        "voice": "en-IN-NeerjaNeural"
+      }
+    }
+  ]
+}

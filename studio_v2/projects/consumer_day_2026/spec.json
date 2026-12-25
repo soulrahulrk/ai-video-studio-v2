@@ -1,0 +1,88 @@
+{
+  "name": "राष्ट्रीय उपभोक्ता दिवस 2026",
+  "work_dir": "c:/Users/rahul/Videos/gta/studio_v2/projects/consumer_day_2026",
+  "output_mp4": "c:/Users/rahul/Videos/gta/Rashtriya_Upbhokta_Diwas_2026_Reel.mp4",
+  "render": {"engine": "reel", "width": 1080, "height": 1920, "fps": 30},
+  "audio": {"tts": "kokoro", "kokoro_voice": "hm_omega", "kokoro_speed": 0.98, "mood": "indian_doc", "target_lufs": -14.0},
+  "palette": {
+    "accent": [255, 168, 46], "secondary": [240, 130, 30], "highlight": [200, 70, 30], "dark": [22, 16, 10],
+    "cream": [250, 246, 238], "bg_center": [34, 48, 84], "bg_mid": [18, 26, 52], "bg_edge": [6, 10, 24]
+  },
+  "hud": {"top_badge": "24 दिसम्बर  •  राष्ट्रीय उपभोक्ता दिवस", "font_primary": "Nirmala UI", "font_numbers": "Impact"},
+  "reel": {"grade": "teal_orange", "grade_strength": 0.8},
+  "shots": [
+    {
+      "id": "hook",
+      "source": "",
+      "vo": "दुकानदार ने एम आर पी से ज़्यादा पैसे माँगे?",
+      "vo_display": "दुकानदार ने MRP से ज़्यादा पैसे माँगे?",
+      "sfx": "impact",
+      "titles": [{"text": "जागो ग्राहक, जागो!", "style": "hook", "t_in": 0.2}],
+      "ai": {"mode": "t2v", "seed": 17,
+             "prompt": "Close-up of a hand slowly placing shiny steel coins one by one onto a worn wooden counter of a small Indian grocery shop, rows of colorful packets on shelves softly blurred in the background, warm afternoon sunlight, slow gentle camera push-in, photorealistic documentary film."},
+      "transition": "flash"
+    },
+    {
+      "id": "today",
+      "source": "",
+      "vo": "आज चौबीस दिसम्बर है, राष्ट्रीय उपभोक्ता दिवस।",
+      "vo_display": "आज 24 दिसम्बर है, राष्ट्रीय उपभोक्ता दिवस।",
+      "transition": "crossfade"
+    },
+    {
+      "id": "law",
+      "source": "",
+      "vo": "इसी दिन, उन्नीस सौ छियासी में, देश को मिला उपभोक्ता संरक्षण कानून।",
+      "vo_display": "इसी दिन, 1986 में, देश को मिला उपभोक्ता संरक्षण कानून।",
+      "titles": [{"text": "1986", "style": "stat", "sub": "उपभोक्ता संरक्षण अधिनियम", "count": false, "t_in": 0.3}],
+      "ai": {"mode": "t2v", "seed": 23,
+             "prompt": "A polished antique brass scale of justice standing on a dark wooden desk in a quiet room, warm golden window light with floating dust particles, the scale pans gently settle, slow cinematic camera dolly around it, shallow depth of field, photorealistic film."},
+      "transition": "crossfade"
+    },
+    {
+      "id": "mrp",
+      "source": "",
+      "vo": "याद रखिए, पैक सामान पर एम आर पी से ज़्यादा लेना गैरकानूनी है।",
+      "vo_display": "याद रखिए, पैक सामान पर MRP से ज़्यादा लेना गैरकानूनी है।",
+      "titles": [{"text": "MRP", "style": "lower", "sub": "अधिकतम खुदरा मूल्य", "t_in": 0.4}],
+      "ai": {"mode": "t2v", "seed": 37,
+             "prompt": "Slow smooth camera dolly along a supermarket shelf in India stocked with neatly arranged colorful packaged food products and bottles, bright clean store lighting, shallow depth of field, steady motion, photorealistic commercial film."},
+      "transition": "dip"
+    },
+    {
+      "id": "rights",
+      "source": "",
+      "vo": "आपके छह अधिकार हैं, सुरक्षा, सूचना, चुनाव, सुनवाई, निवारण, और उपभोक्ता जागरूकता।",
+      "titles": [{"text": "आपके 6 अधिकार", "style": "hook", "t_in": 0.2}],
+      "transition": "crossfade"
+    },
+    {
+      "id": "bill",
+      "source": "",
+      "vo": "हर खरीद पर पक्का बिल ज़रूर लीजिए।",
+      "titles": [{"text": "पक्का बिल", "style": "lower", "sub": "शिकायत में यही आपका सबूत है", "t_in": 0.4}],
+      "ai": {"mode": "t2v", "seed": 43,
+             "prompt": "Close-up of hands folding a small white paper receipt in half and tucking it carefully into a brown leather wallet, warm indoor light, a busy Indian market softly blurred in the background, shallow depth of field, slow push-in, photorealistic documentary film."},
+      "transition": "wipe"
+    },
+    {
+      "id": "helpline",
+      "source": "",
+      "vo": "धोखा हुआ? एक नौ एक पाँच पर कॉल कीजिए।",
+      "vo_display": "धोखा हुआ? 1915 पर कॉल कीजिए।",
+      "titles": [{"text": "1915", "style": "stat", "sub": "राष्ट्रीय उपभोक्ता हेल्पलाइन", "count": false, "t_in": 0.3}],
+      "ai": {"mode": "t2v", "seed": 53,
+             "prompt": "Close-up of a hand holding a smartphone on a busy Indian market street in the evening, the background softly blurred with warm bokeh lights and passing people, gentle handheld camera motion, photorealistic documentary film."},
+      "transition": "dip",
+      "transition_s": 0.6
+    },
+    {
+      "id": "finale",
+      "source": "",
+      "vo": "जागो ग्राहक, जागो!",
+      "titles": [{"text": "हेल्पलाइन 1915", "style": "lower", "sub": "टोल-फ़्री: 1800-11-4000", "t_in": 0.3}],
+      "sfx": "chime",
+      "min_duration": 3.0
+    }
+  ]
+}

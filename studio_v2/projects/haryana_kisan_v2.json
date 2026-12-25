@@ -1,0 +1,218 @@
+{
+  "name": "Haryana Kisan Diwas 2026 V2",
+  "work_dir": "c:/Users/rahul/Videos/gta/studio_v2/projects/haryana_kisan_v2",
+  "output_mp4": "c:/Users/rahul/Videos/gta/Haryana_Kisan_Diwas_2026_V2.mp4",
+  "render": {
+    "engine": "pyqt6",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 30.0,
+    "cq": 16,
+    "bitrate": "16M",
+    "maxrate": "26M",
+    "use_nvenc": true,
+    "enable_depth_parallax": true,
+    "probe_times": [0.4, 2.2, 5.2, 11.8, 15.0, 19.0, 25.0, 29.2]
+  },
+  "audio": {
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "-6%",
+    "pitch": "-4Hz",
+    "mood": "indian_doc",
+    "heartbeat_times": [0.65, 1.55, 2.45],
+    "chime_times": [22.25, 27.2],
+    "sample_rate": 48000,
+    "fade_out_s": 1.2,
+    "duck_strength": 0.52,
+    "lines": [
+      {
+        "id": "vo1",
+        "start": 0.28,
+        "speak_text": "थाली की हर रोटी के पीछे...",
+        "display_text": "थाली की हर रोटी के पीछे..."
+      },
+      {
+        "id": "vo2",
+        "start": 3.15,
+        "speak_text": "सूरज से पहले जागता है, हरियाणा का किसान।",
+        "display_text": "सूरज से पहले जागता है, हरियाणा का किसान।"
+      },
+      {
+        "id": "vo3",
+        "start": 7.8,
+        "speak_text": "देश की सिर्फ डेढ़ प्रतिशत धरती...",
+        "display_text": "देश की सिर्फ 1.4% धरती..."
+      },
+      {
+        "id": "vo4",
+        "start": 11.4,
+        "speak_text": "फिर भी पूरे देश का चौदह प्रतिशत अन्न, हरियाणा देता है।",
+        "display_text": "फिर भी ~14% अन्न, हरियाणा देता है।"
+      },
+      {
+        "id": "vo5",
+        "start": 16.95,
+        "speak_text": "सिरसा से करनाल तक, पसीना बनकर सोना उगता है।",
+        "display_text": "सिरसा से करनाल तक, पसीना सोना बनता है।"
+      },
+      {
+        "id": "vo6",
+        "start": 22.25,
+        "speak_text": "तेईस दिसम्बर, किसान दिवस। हरियाणा के हर किसान को शत् शत् नमन।",
+        "display_text": "23 दिसम्बर · किसान दिवस। हर किसान को नमन।"
+      }
+    ]
+  },
+  "palette": {
+    "accent": [245, 190, 56],
+    "secondary": [234, 152, 24],
+    "highlight": [168, 52, 26],
+    "dark": [48, 34, 24],
+    "cream": [248, 241, 224],
+    "bg_center": [74, 52, 34],
+    "bg_mid": [38, 26, 18],
+    "bg_edge": [14, 10, 7]
+  },
+  "hud": {
+    "top_badge": "23 दिसम्बर 2026  •  किसान दिवस",
+    "top_badge_end": 21.8,
+    "hook_text": "हर रोटी के पीछे...",
+    "hook_end": 2.95,
+    "finale_t": 22.25,
+    "finale_title": "हरियाणा का किसान",
+    "finale_subtitle": "मिट्टी का असली हीरो",
+    "stamp_text": "किसान दिवस",
+    "stamp_t": 22.45,
+    "font_primary": "Nirmala UI",
+    "font_numbers": "Impact",
+    "enable_grain": true,
+    "enable_vignette": true,
+    "enable_light_leaks": true,
+    "enable_motes": true,
+    "end_fade_start": 29.35
+  },
+  "cards": [
+    {
+      "id": "roti",
+      "image": "c:/Users/rahul/Videos/gta/haryana-kisan/assets/haryana_roti.jpg",
+      "x": 580,
+      "y": 760,
+      "w": 760,
+      "h": 1013,
+      "rot": -2.0,
+      "caption": "चूल्हे की रोटी • हरियाणा",
+      "depth_strength": 18.0,
+      "pan_bias": -0.3
+    },
+    {
+      "id": "hands",
+      "image": "c:/Users/rahul/Videos/gta/haryana-kisan/assets/wheat_hands.jpg",
+      "x": 1950,
+      "y": 720,
+      "w": 840,
+      "h": 1260,
+      "rot": 1.4,
+      "caption": "सोना उगाते हाथ",
+      "depth_strength": 24.0,
+      "pan_bias": 0.2
+    },
+    {
+      "id": "sarson",
+      "image": "c:/Users/rahul/Videos/gta/haryana-kisan/assets/sarson_dawn.jpg",
+      "x": 3340,
+      "y": 980,
+      "w": 880,
+      "h": 1320,
+      "rot": -1.3,
+      "caption": "सरसों के खेत • सुबह का कोहरा",
+      "depth_strength": 26.0,
+      "pan_bias": -0.25
+    },
+    {
+      "id": "wheat",
+      "image": "c:/Users/rahul/Videos/gta/haryana-kisan/assets/haryana_wheat_real.jpg",
+      "x": 390,
+      "y": 3500,
+      "w": 900,
+      "h": 600,
+      "rot": 1.4,
+      "caption": "हरियाणा के गेहूँ के खेत",
+      "depth_strength": 18.0,
+      "pan_bias": 0.3
+    },
+    {
+      "id": "sunset",
+      "image": "c:/Users/rahul/Videos/gta/haryana-kisan/assets/sunset_finale.jpg",
+      "x": 3480,
+      "y": 3480,
+      "w": 940,
+      "h": 1460,
+      "rot": 0.0,
+      "caption": "मिट्टी का असली हीरो",
+      "depth_strength": 28.0,
+      "pan_bias": 0.0
+    }
+  ],
+  "camera": [
+    {"t": 0.0, "x": 580, "y": 760, "zoom": 1.28},
+    {"t": 0.95, "x": 580, "y": 760, "zoom": 1.15},
+    {"t": 1.65, "x": 1950, "y": 720, "zoom": 1.14},
+    {"t": 2.9, "x": 1950, "y": 800, "zoom": 1.22},
+    {"t": 3.85, "x": 3340, "y": 980, "zoom": 1.13},
+    {"t": 7.35, "x": 3340, "y": 890, "zoom": 1.2},
+    {"t": 8.6, "x": 1950, "y": 2680, "zoom": 0.52},
+    {"t": 11.4, "x": 1820, "y": 2380, "zoom": 0.88},
+    {"t": 13.6, "x": 1950, "y": 2790, "zoom": 0.52},
+    {"t": 16.2, "x": 1950, "y": 2840, "zoom": 0.51},
+    {"t": 17.5, "x": 390, "y": 3410, "zoom": 0.96},
+    {"t": 20.9, "x": 420, "y": 3380, "zoom": 0.92},
+    {"t": 22.35, "x": 3480, "y": 3480, "zoom": 0.99},
+    {"t": 26.7, "x": 3480, "y": 3430, "zoom": 1.03},
+    {"t": 28.45, "x": 1950, "y": 2280, "zoom": 0.232},
+    {"t": 29.99, "x": 1950, "y": 2280, "zoom": 0.23}
+  ],
+  "threads": [
+    {"p0": [960, 740], "p1": [1520, 720], "t_start": 0.7, "t_end": 1.5, "color": [245, 190, 56], "width": 9, "sag": 55},
+    {"p0": [2380, 750], "p1": [2890, 960], "t_start": 3.0, "t_end": 4.0, "color": [245, 190, 56], "width": 9, "sag": 60},
+    {"p0": [3290, 1690], "p1": [2890, 1840], "t_start": 7.2, "t_end": 8.6, "color": [168, 52, 26], "width": 10, "sag": 45},
+    {"p0": [995, 3320], "p1": [855, 3440], "t_start": 16.5, "t_end": 17.6, "color": [245, 190, 56], "width": 10, "sag": 55},
+    {"p0": [2905, 3480], "p1": [2995, 3480], "t_start": 21.0, "t_end": 22.4, "color": [245, 190, 56], "width": 11, "sag": 40}
+  ],
+  "quotes": [
+    {"text": "पसीना बनकर सोना उगता है।", "x": 390, "y": 3110, "t_start": 17.0, "t_end": 30.0, "size": 54}
+  ],
+  "map": {
+    "geojson": "c:/Users/rahul/Videos/gta/haryana-kisan/assets/india_haryana_lite.json",
+    "cx": 1950.0,
+    "cy": 2760.0,
+    "scale": 54.0,
+    "lon0": 82.0,
+    "lat0": 22.5,
+    "title": "भारत का अन्न भंडार — हरियाणा",
+    "highlight_key": "is_haryana",
+    "hub_lon": 76.35,
+    "hub_lat": 29.3,
+    "route_start_t": 12.1,
+    "cities": [
+      {"name": "सिरसा", "lon": 75.03, "lat": 29.53, "dx": -124, "dy": -18},
+      {"name": "हिसार", "lon": 75.72, "lat": 29.15, "dx": -122, "dy": 36},
+      {"name": "कैथल", "lon": 76.4, "lat": 29.8, "dx": -22, "dy": -38},
+      {"name": "करनाल", "lon": 76.99, "lat": 29.69, "dx": 26, "dy": -16},
+      {"name": "जींद", "lon": 76.32, "lat": 29.32, "dx": -12, "dy": 52, "fade_at": 12.0}
+    ],
+    "routes": [
+      {"name": "दिल्ली", "lon": 77.21, "lat": 28.61, "dx": 28, "dy": 20, "is_primary": true},
+      {"name": "मुंबई", "lon": 72.88, "lat": 19.08, "dx": -102, "dy": 10},
+      {"name": "कोलकाता", "lon": 88.36, "lat": 22.57, "dx": 20, "dy": 10},
+      {"name": "बेंगलुरु", "lon": 77.59, "lat": 12.97, "dx": -116, "dy": 16},
+      {"name": "चेन्नई", "lon": 80.27, "lat": 13.08, "dx": 20, "dy": 16},
+      {"name": "गुवाहाटी", "lon": 91.73, "lat": 26.14, "dx": 18, "dy": 6}
+    ],
+    "stats": [
+      {"t_start": 8.6, "x": 1080, "y": 3545, "target_value": 1.4, "suffix": "%", "decimals": 1, "label": "देश की धरती", "progress": 0.14},
+      {"t_start": 11.6, "x": 1685, "y": 3545, "target_value": 14, "prefix": "~", "suffix": "%", "decimals": 0, "label": "केंद्रीय अन्न भंडार", "progress": 0.56},
+      {"t_start": 13.2, "x": 2290, "y": 3545, "target_value": 30, "suffix": "%", "decimals": 0, "display_override": "20–30%", "label": "गेहूँ योगदान", "progress": 0.85}
+    ]
+  }
+}

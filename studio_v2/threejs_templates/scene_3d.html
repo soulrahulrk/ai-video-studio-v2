@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Studio V2 Three.js Stage</title>
+  <style>html, body { margin:0; padding:0; overflow:hidden; background:#140e09; } canvas { display:block; }</style>
+</head>
+<body>
+  <script type="module">
+    import * as THREE from '/node_modules/three/build/three.module.js';
+    const w = window.innerWidth, h = window.innerHeight;
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(w, h);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    document.body.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color('#18110c');
+    const cam = new THREE.PerspectiveCamera(42, w / h, 0.1, 100);
+    cam.position.set(0, 0.8, 5.2);
+
+    const geo = new THREE.TorusKnotGeometry(1.0, 0.28, 160, 24);
+    const mat = new THREE.MeshStandardMaterial({ color: '#f5be38', metalness: 0.88, roughness: 0.22 });
+    const mesh = new THREE.Mesh(geo, mat);
+    scene.add(mesh);
+
+    const key = new THREE.DirectionalLight('#ffd59a', 2.8); key.position.set(4, 5, 4); scene.add(key);
+    const rim = new THREE.PointLight('#6fb2ff', 4.0, 20); rim.position.set(-4, -1, 2); scene.add(rim);
+    scene.add(new THREE.AmbientLight('#403020', 0.6));
+
+    window.__setTime = (t) => {
+      mesh.rotation.y = t * 0.8;
+      mesh.rotation.x = Math.sin(t * 0.5) * 0.35;
+      renderer.render(scene, cam);
+    };
+    window.__setTime(0.6);
+  </script>
+</body>
+</html>

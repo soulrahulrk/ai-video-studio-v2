@@ -1,0 +1,93 @@
+{
+  "total_s": 37.25,
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 4.35,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "hook_2480bee42235c2.mp4",
+      "vo_s": 3.48,
+      "transition": "flash",
+      "warnings": []
+    },
+    {
+      "id": "today",
+      "start": 3.9,
+      "end": 8.23,
+      "kind": "card",
+      "motion": "drift",
+      "media": "",
+      "vo_s": 3.56,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "law",
+      "start": 7.78,
+      "end": 14.02,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "law_3a914eff00fec8.mp4",
+      "vo_s": 5.46,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "mrp",
+      "start": 13.57,
+      "end": 19.53,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "mrp_0ff625fd4d26a3.mp4",
+      "vo_s": 5.19,
+      "transition": "dip",
+      "warnings": []
+    },
+    {
+      "id": "rights",
+      "start": 19.08,
+      "end": 26.8,
+      "kind": "card",
+      "motion": "drift",
+      "media": "",
+      "vo_s": 6.94,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "bill",
+      "start": 26.35,
+      "end": 29.9,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "bill_a1a626c600d17f.mp4",
+      "vo_s": 2.78,
+      "transition": "wipe",
+      "warnings": []
+    },
+    {
+      "id": "helpline",
+      "start": 29.45,
+      "end": 33.45,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "helpline_683ae9366a8a4e.mp4",
+      "vo_s": 3.16,
+      "transition": "dip",
+      "warnings": []
+    },
+    {
+      "id": "finale",
+      "start": 32.85,
+      "end": 37.25,
+      "kind": "card",
+      "motion": "drift",
+      "media": "",
+      "vo_s": 1.67,
+      "transition": "cut",
+      "warnings": []
+    }
+  ]
+}

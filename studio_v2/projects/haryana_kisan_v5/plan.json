@@ -1,0 +1,82 @@
+{
+  "total_s": 28.7,
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 3.1,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "roti_hook_live.mp4",
+      "vo_s": 2.23,
+      "transition": "dip",
+      "warnings": []
+    },
+    {
+      "id": "dawn",
+      "start": 2.65,
+      "end": 6.71,
+      "kind": "image",
+      "motion": "push_in",
+      "media": "courtyard_dawn_gen.jpg",
+      "vo_s": 3.29,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "land",
+      "start": 6.26,
+      "end": 10.01,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "sarson_live.mp4",
+      "vo_s": 2.98,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "grain",
+      "start": 9.56,
+      "end": 14.91,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "wheat_hands_live.mp4",
+      "vo_s": 4.57,
+      "transition": "wipe",
+      "warnings": []
+    },
+    {
+      "id": "sweat",
+      "start": 14.46,
+      "end": 19.06,
+      "kind": "image",
+      "motion": "pan_up",
+      "media": "woman_farmer_gen.jpg",
+      "vo_s": 3.83,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "legacy",
+      "start": 18.61,
+      "end": 24.5,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "legacy_b08b19b8ece15a.mp4",
+      "vo_s": 5.04,
+      "transition": "dip",
+      "warnings": []
+    },
+    {
+      "id": "finale",
+      "start": 23.9,
+      "end": 28.7,
+      "kind": "video",
+      "motion": "push_in",
+      "media": "sunset_live.mp4",
+      "vo_s": 0.0,
+      "transition": "cut",
+      "warnings": []
+    }
+  ]
+}

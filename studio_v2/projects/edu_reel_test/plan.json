@@ -1,0 +1,60 @@
+{
+  "total_s": 19.79,
+  "shots": [
+    {
+      "id": "s1",
+      "start": 0.0,
+      "end": 2.4,
+      "kind": "image",
+      "motion": "push_in",
+      "media": "photo_1_sun.jpg",
+      "vo_s": 1.48,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "s2",
+      "start": 1.95,
+      "end": 7.23,
+      "kind": "image",
+      "motion": "pan_right",
+      "media": "photo_2_eq.jpg",
+      "vo_s": 4.51,
+      "transition": "dip",
+      "warnings": []
+    },
+    {
+      "id": "s3",
+      "start": 6.78,
+      "end": 11.47,
+      "kind": "image",
+      "motion": "pull_out",
+      "media": "photo_3_cycle.jpg",
+      "vo_s": 3.92,
+      "transition": "crossfade",
+      "warnings": []
+    },
+    {
+      "id": "s4",
+      "start": 11.02,
+      "end": 15.66,
+      "kind": "card",
+      "motion": "drift",
+      "media": "",
+      "vo_s": 3.87,
+      "transition": "flash",
+      "warnings": []
+    },
+    {
+      "id": "s5",
+      "start": 15.21,
+      "end": 19.79,
+      "kind": "card",
+      "motion": "drift",
+      "media": "",
+      "vo_s": 2.63,
+      "transition": "cut",
+      "warnings": []
+    }
+  ]
+}

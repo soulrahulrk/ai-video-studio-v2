@@ -1,0 +1,53 @@
+# Generated media & videos
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+
+# Generated audio
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+
+# Model weights & caches
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+*.task
+*.npy
+*.db
+*.zip
+depth_cache/
+probe/
+probe_v2/
+verify/
+_cmp_tmp/
+_engine_probes/
+ai_clips/
+
+# Environments & build artifacts
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+package-lock.json
+
+# Secrets & local state
+.env
+.env.*
+*token*
+*secret*
+studio_v2/state/

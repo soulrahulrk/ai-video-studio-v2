@@ -1,0 +1,247 @@
+{
+  "name": "Photosynthesis Explained — Studio V2 Demo",
+  "work_dir": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis",
+  "output_mp4": "c:\\Users\\rahul\\Videos\\gta\\Studio_V2_Edu_Demo.mp4",
+  "render": {
+    "engine": "pyqt6",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 18.0,
+    "cq": 16,
+    "bitrate": "14M",
+    "maxrate": "22M",
+    "use_nvenc": true,
+    "enable_depth_parallax": true,
+    "probe_times": [
+      1.0,
+      7.0,
+      13.0,
+      17.5
+    ]
+  },
+  "audio": {
+    "voice": "en-IN-NeerjaNeural",
+    "rate": "-4%",
+    "pitch": "+0Hz",
+    "mood": "edu_calm",
+    "lines": [
+      {
+        "id": "vo1",
+        "start": 0.4,
+        "speak_text": "Every green leaf is a tiny solar factory.",
+        "display_text": "Every green leaf is a tiny solar factory."
+      },
+      {
+        "id": "vo2",
+        "start": 5.2,
+        "speak_text": "Sunlight turns water and carbon dioxide into glucose and oxygen.",
+        "display_text": "6 CO₂ + 6 H₂O → Glucose + 6 O₂"
+      },
+      {
+        "id": "vo3",
+        "start": 11.4,
+        "speak_text": "That single reaction feeds life and refreshes the air we breathe.",
+        "display_text": "Feeds life & refreshes Earth's air."
+      }
+    ],
+    "chime_times": [
+      12.8
+    ],
+    "heartbeat_times": [],
+    "sample_rate": 48000,
+    "fade_out_s": 1.2,
+    "duck_strength": 0.52
+  },
+  "palette": {
+    "accent": [
+      118,
+      224,
+      148
+    ],
+    "secondary": [
+      245,
+      206,
+      76
+    ],
+    "highlight": [
+      56,
+      152,
+      92
+    ],
+    "dark": [
+      14,
+      28,
+      22
+    ],
+    "cream": [
+      240,
+      250,
+      242
+    ],
+    "bg_center": [
+      28,
+      62,
+      48
+    ],
+    "bg_mid": [
+      14,
+      34,
+      26
+    ],
+    "bg_edge": [
+      6,
+      16,
+      12
+    ]
+  },
+  "hud": {
+    "top_badge": "SCIENCE IN 18 SECONDS  •  STUDIO V2",
+    "top_badge_end": 12.4,
+    "hook_text": "How Plants Eat Sunlight",
+    "hook_end": 3.2,
+    "finale_t": 12.6,
+    "finale_title": "Photosynthesis",
+    "finale_subtitle": "Nature's Solar Engine",
+    "stamp_text": "EDU DEMO",
+    "stamp_t": 12.9,
+    "font_primary": "Segoe UI",
+    "font_numbers": "Impact",
+    "enable_grain": true,
+    "enable_vignette": true,
+    "enable_light_leaks": true,
+    "enable_motes": true,
+    "end_fade_start": 17.4
+  },
+  "cards": [
+    {
+      "id": "sun",
+      "image": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis\\assets\\photo_1_sun.jpg",
+      "x": 640,
+      "y": 860,
+      "w": 840,
+      "h": 1120,
+      "rot": -1.5,
+      "caption": "Step 1 · Sunlight Absorption",
+      "depth_strength": 14.0,
+      "pan_bias": 0.0
+    },
+    {
+      "id": "eq",
+      "image": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis\\assets\\photo_2_eq.jpg",
+      "x": 1960,
+      "y": 860,
+      "w": 840,
+      "h": 1120,
+      "rot": 1.2,
+      "caption": "Step 2 · Chemical Equation",
+      "depth_strength": 14.0,
+      "pan_bias": 0.0
+    },
+    {
+      "id": "cycle",
+      "image": "c:\\Users\\rahul\\Videos\\gta\\studio_v2\\projects\\edu_photosynthesis\\assets\\photo_3_cycle.jpg",
+      "x": 3280,
+      "y": 860,
+      "w": 840,
+      "h": 1120,
+      "rot": 0.0,
+      "caption": "Step 3 · Oxygen & Energy",
+      "depth_strength": 14.0,
+      "pan_bias": 0.0
+    }
+  ],
+  "camera": [
+    {
+      "t": 0.0,
+      "x": 640,
+      "y": 860,
+      "zoom": 1.18
+    },
+    {
+      "t": 4.4,
+      "x": 640,
+      "y": 860,
+      "zoom": 1.08
+    },
+    {
+      "t": 5.3,
+      "x": 1960,
+      "y": 860,
+      "zoom": 1.08
+    },
+    {
+      "t": 10.5,
+      "x": 1960,
+      "y": 860,
+      "zoom": 1.13
+    },
+    {
+      "t": 11.4,
+      "x": 3280,
+      "y": 860,
+      "zoom": 1.06
+    },
+    {
+      "t": 15.6,
+      "x": 3280,
+      "y": 860,
+      "zoom": 1.02
+    },
+    {
+      "t": 17.1,
+      "x": 1960,
+      "y": 860,
+      "zoom": 0.305
+    },
+    {
+      "t": 17.99,
+      "x": 1960,
+      "y": 860,
+      "zoom": 0.3
+    }
+  ],
+  "threads": [
+    {
+      "p0": [
+        1060,
+        860
+      ],
+      "p1": [
+        1540,
+        860
+      ],
+      "t_start": 4.2,
+      "t_end": 5.1,
+      "color": [
+        118,
+        224,
+        148
+      ],
+      "width": 9,
+      "sag": 55
+    },
+    {
+      "p0": [
+        2380,
+        860
+      ],
+      "p1": [
+        2860,
+        860
+      ],
+      "t_start": 10.4,
+      "t_end": 11.3,
+      "color": [
+        245,
+        206,
+        76
+      ],
+      "width": 9,
+      "sag": 55
+    }
+  ],
+  "quotes": [],
+  "map": null,
+  "extra": {}
+}

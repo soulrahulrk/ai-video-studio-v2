@@ -1,0 +1,20 @@
+{
+  "name": "studio-v2-remotion",
+  "private": true,
+  "version": "2.0.0",
+  "license": "UNLICENSED",
+  "description": "Studio V2.0 reusable Remotion templates. Free for individuals & companies <=3 employees; Company License required for 4+.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:reel": "remotion render src/index.ts SocialReel out/reel.mp4"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}
